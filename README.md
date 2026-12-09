@@ -3,7 +3,7 @@
 `wirecat-funnel` publishes the MCP servers on your computer at one public HTTPS address through
 [Tailscale Funnel](https://tailscale.com/kb/1223/funnel). It needs no administrator password and no Tailscale app:
 it is its own small Tailscale device, built on Tailscale's [`tsnet`](https://tailscale.com/kb/1244/tsnet) library,
-with its state in one folder of yours. WireCat Desktop installs and drives it; you can also use it from a terminal.
+with its state in one folder of yours. WireCat Desktop installs and drives it, and you can also use it from a terminal.
 
 ```sh
 npm install --global @wirecat/funnel
